@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="ncGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E3A8A"/>
+      <stop offset="100%" stop-color="#2563EB"/>
+    </linearGradient>
+  </defs>
+  <!-- Background rounded squircle -->
+  <rect width="64" height="64" rx="16" fill="url(#ncGrad)"/>
+  
+  <!-- Open Book Pages (White) -->
+  <path d="M14 44.5C18.5 42 25 42 32 45C39 42 45.5 42 50 44.5V23C45.5 20.5 39 20.5 32 23.5C25 20.5 18.5 20.5 14 23V44.5Z" fill="#FFFFFF" fill-opacity="0.95"/>
+  <path d="M32 23.5V45" stroke="#2563EB" stroke-width="2" stroke-linecap="round"/>
+  
+  <!-- Graduation Star / Spark of Knowledge (Warm Amber Gold) -->
+  <circle cx="32" cy="14" r="3.5" fill="#F59E0B"/>
+  <path d="M32 9V11M32 17V19M27 14H29M35 14H37" stroke="#F59E0B" stroke-width="1.5" stroke-linecap="round"/>
+</svg>

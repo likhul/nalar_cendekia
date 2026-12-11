@@ -1,0 +1,30 @@
+/* Kartu member digital. Warna kartu tetap (tidak ikut mode gelap) agar hasil cetak konsisten. */
+.card-stage { display:flex; justify-content:center; }
+.member-card { width:100%; max-width:440px; aspect-ratio:85.6/54; border-radius:18px; padding:18px 20px; color:#fff; display:flex; flex-direction:column; justify-content:space-between;
+  background:linear-gradient(135deg,#2F5FD0 0%,#244BA8 60%,#1E3F8F 100%); box-shadow:0 14px 30px -14px rgba(47,95,208,.8); position:relative; overflow:hidden;
+  -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+.member-card::after { content:""; position:absolute; right:-40px; top:-40px; width:150px; height:150px; border-radius:50%; background:rgba(255,213,74,.22); }
+.mc-top,.mc-body { display:flex; justify-content:space-between; align-items:flex-start; gap:10px; position:relative; z-index:1; }
+.mc-body { align-items:flex-end; }
+.mc-brand { display:flex; gap:10px; align-items:center; }
+.mc-brand b { display:block; font-family:var(--f-display); font-size:1.15em; line-height:1.05; color:#fff; }
+.mc-brand small { font-size:.72em; opacity:.85; }
+.mc-mark { width:38px; height:38px; border-radius:11px; background:#FFD54A; color:#1B2A41; display:grid; place-items:center; font-family:var(--f-display); font-weight:700; font-size:1.2rem; }
+.mc-level { font-size:.75rem; font-weight:800; padding:3px 12px; border-radius:999px; background:#fff; color:#1B2A41; }
+.mc-bronze { background:#F2C9A0; } .mc-silver { background:#E3E8F1; } .mc-gold { background:#FFD54A; }
+.mc-info { display:flex; flex-direction:column; gap:3px; min-width:0; }
+.mc-name { font-family:var(--f-display); font-size:1.35rem; font-weight:700; line-height:1.1; overflow-wrap:anywhere; }
+.mc-line { display:flex; gap:8px; font-size:.82rem; } .mc-line span { opacity:.8; min-width:52px; }
+.mc-number { margin-top:6px; font-weight:800; letter-spacing:.08em; font-size:1rem; background:rgba(255,255,255,.16); border-radius:8px; padding:3px 10px; display:inline-block; width:fit-content; }
+.mc-qr { width:92px; height:92px; flex:none; background:#fff; border-radius:10px; padding:6px; display:grid; place-items:center; }
+.mc-qr svg { width:100%; height:100%; display:block; }
+
+@media print {
+  .no-print { display:none !important; }
+  body { background:#fff !important; }
+  .content { padding:0 !important; }
+  .card-stage { justify-content:flex-start; }
+  .member-card { width:85.6mm; max-width:none; height:54mm; aspect-ratio:auto; border-radius:3mm; box-shadow:none; padding:4mm 5mm; }
+  .mc-name { font-size:13pt; } .mc-line { font-size:8pt; } .mc-number { font-size:9pt; }
+  .mc-qr { width:22mm; height:22mm; padding:1.5mm; }
+}

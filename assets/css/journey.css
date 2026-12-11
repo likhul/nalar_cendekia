@@ -1,0 +1,23 @@
+/* Segmentasi dan customer journey */
+.journey-path { display:grid; grid-template-columns:repeat(6,1fr); gap:14px; }
+.j-step { position:relative; background:var(--paper); border:1px solid var(--line); border-radius:16px; padding:14px; display:flex; flex-direction:column; gap:4px; box-shadow:var(--shadow); }
+.j-step:not(:last-child)::after { content:"\203A"; position:absolute; right:-13px; top:50%; transform:translateY(-50%); font-size:1.6rem; font-weight:800; color:var(--blue); z-index:1; }
+.j-num { width:30px; height:30px; border-radius:50%; background:var(--blue); color:var(--blue-ink); display:grid; place-items:center; font-weight:800; font-size:.85rem; }
+.j-name { font-family:var(--f-display); font-weight:700; font-size:1.05rem; }
+.j-count { font-family:var(--f-display); font-size:2rem; line-height:1; font-variant-numeric:tabular-nums; }
+.j-sub { font-size:.78rem; color:var(--muted); }
+.j-bar,.seg-bar { height:8px; border-radius:999px; background:var(--paper2); border:1px solid var(--line); overflow:hidden; }
+.j-bar span,.seg-bar span { display:block; height:100%; background:var(--blue); }
+.name-list { list-style:none; margin:8px 0 0; padding:0; display:flex; flex-wrap:wrap; gap:6px; }
+details.who summary { cursor:pointer; font-weight:700; font-size:.85rem; color:var(--blue); }
+
+.seg-card { display:flex; flex-direction:column; gap:10px; height:100%; }
+.seg-head { display:flex; align-items:center; gap:12px; }
+.seg-icon { width:44px; height:44px; border-radius:12px; display:grid; place-items:center; font-size:1.3rem; background:var(--blue-soft); color:var(--blue); flex:none; }
+.seg-head h2 { margin:0; font-size:1.15rem; }
+.seg-count { margin-left:auto; font-family:var(--f-display); font-size:2rem; line-height:1; }
+.seg-card h3 { font-size:.72rem; text-transform:uppercase; letter-spacing:.07em; color:var(--muted); font-family:var(--f-body); font-weight:800; margin:0 0 2px; }
+.seg-card p { margin:0; font-size:.9rem; }
+
+@media (max-width:1199.98px) { .journey-path { grid-template-columns:repeat(3,1fr); } .j-step:nth-child(3n)::after { display:none; } }
+@media (max-width:575.98px) { .journey-path { grid-template-columns:1fr; } .j-step::after { display:none; } }
